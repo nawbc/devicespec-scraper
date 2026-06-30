@@ -1,0 +1,28 @@
+{
+  "name": "devicespec-scraper",
+  "version": "1.0.0",
+  "description": "Scrape structured mobile phone specs from DeviceSpecifications into JSON",
+  "main": "scrape.js",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "scrape:2022": "node scrape.js --headless --min-year 2022",
+    "scrape:continue": "node scrape.js",
+    "scrape:test": "node scrape.js --brands Samsung --device-limit 5",
+    "explore": "node explore.js"
+  },
+  "keywords": [
+    "scraper",
+    "mobile",
+    "phone",
+    "specs",
+    "playwright",
+    "devicespecifications"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "playwright": "^1.61.1"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.codegraph/
+data/session.json
+data/progress.json
+data/phones.json
+playwright-report/
+test-results/
